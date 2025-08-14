@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Passed Tests",
+    "matchedStatuses": ["passed"]
+  },
+  {
+    "name": "Skipped Tests",
+    "matchedStatuses": ["skipped"]
+  },
+  {
+    "name": "API Connection Issues",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*Connection.*|.*Timeout.*|.*Network.*"
+  },
+  {
+    "name": "Authentication Failures",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*401.*|.*403.*|.*Unauthorized.*|.*Forbidden.*"
+  },
+  {
+    "name": "Validation Errors",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*400.*|.*422.*|.*Validation.*|.*Invalid.*"
+  },
+  {
+    "name": "Server Errors",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*500.*|.*502.*|.*503.*|.*504.*|.*Server.*"
+  },
+  {
+    "name": "Data Issues",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*Data.*|.*Content.*|.*Response.*"
+  },
+  {
+    "name": "Test Framework Issues",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*TestNG.*|.*Cucumber.*|.*Step.*|.*Definition.*"
+  }
+]
